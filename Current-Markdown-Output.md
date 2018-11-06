@@ -24,4 +24,6 @@ I want something else to happen
 
 #### Scenario: Second feature's first scenario
 
+*`@DatabaseScenario`*
+
 #### Scenario: Second feature's second scenario
