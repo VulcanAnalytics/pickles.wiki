@@ -10,6 +10,8 @@ As a person
 
 I want something else to happen
 
+#### Scenario: First feature's scenario
+
 *`@Ignore`*
 
 ### My Second Feature
@@ -19,3 +21,7 @@ In order to achieve something
 As a person
 
 I want something else to happen
+
+#### Scenario: Second feature's first scenario
+
+#### Scenario: Second feature's second scenario
