@@ -10,6 +10,8 @@ As a person
 
 I want something else to happen
 
+*`@Ignore`*
+
 ### My Second Feature
 
 In order to achieve something
