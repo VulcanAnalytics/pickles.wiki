@@ -10,7 +10,18 @@ As a person
 
 I want something else to happen
 
-#### Scenario: First feature's scenario
+#### Scenario: First feature's scenario>
+> **Given** I setup something
+>
+> **And** I prepare something else with table
+>
+> | Something | Anotherthing |
+> | --- | --- |
+> | Hello | World |
+>
+> **When** I execute my process
+>
+> **Then** I check conditions are correct
 
 *`@Ignore`*
 
