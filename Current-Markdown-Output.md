@@ -10,7 +10,17 @@ As a person
 
 I want something else to happen
 
-#### Scenario: First feature's scenario>
+*`@DatabaseTask`*
+#### Background:
+> **Given** I prepare something
+>
+> **And** I prepare something else with table
+>
+> | Something | Anotherthing |
+> | --- | --- |
+> | Hello | World |
+
+#### Scenario: First feature's scenario
 > **Given** I setup something
 >
 > **And** I prepare something else with table
