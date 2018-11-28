@@ -48,3 +48,19 @@ I want something else to happen
 *`@DatabaseScenario`*
 
 #### Scenario: Second feature's second scenario
+
+#### Scenario Outline: Many Scenarios In One
+> **Given** I setup \<Something\>
+>
+> **And** I prepare \<Anotherthing\> else
+>
+> **When** I execute my process
+>
+> **Then** I check conditions are correct
+>
+> Examples:
+>
+> | Something | Anotherthing |
+> | --- | --- |
+> | Hello | World |
+> | Goodbye | World |
